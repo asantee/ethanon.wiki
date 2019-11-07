@@ -1,4 +1,4 @@
-* [About Ethanon Engine](About-Ethanon-Engine)
+* [About Ethanon Engine](Home)
   * [Quick start guide](Quick-start-guide)
     * [Project directories and hierarchy][Project-directories-and-hierarchy]
     * [File Formats](File-Formats)
