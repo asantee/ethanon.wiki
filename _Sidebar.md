@@ -1,9 +1,7 @@
-*   [About Ethanon Engine](/manual/6)
-
-*   [Quick start guide](/manual/80)
-
-*   [Project directories and hierarchy](/manual/21)
-*   [File Formats](/manual/7)
+* [About Ethanon Engine](About-Ethanon-Engine)
+*  [Quick start guide](Quick-start-guide)
+*   [Project directories and hierarchy]
+*   [File Formats]
 
 *   [The app.enml file](/manual/69)
 
