@@ -1,0 +1,1 @@
+Yes. Ethanon Engine was not designed for non-programmers. The developer must have good understanding on game logic as well.

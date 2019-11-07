@@ -1,0 +1,1 @@
+It is free software, but it doesn't mean that it is not commercial. Your game studio may request features and get personal or group training. Contact me for more info: andre.santee@gmail.com
