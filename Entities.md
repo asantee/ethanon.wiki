@@ -2,30 +2,25 @@ Each scene consists in a list of 2D entities, such as walls, pillars, crates, ch
 
 Entities may be dynamically added to scene during gameplay through scripting (`AddEntity` function).
 
-  *![][1] 
-    
-    The Entity Editor tab
+## The Entity Editor tab:
+![Entity Editor][1] 
 
 Each entity may consist of:
+ 
+ **Sprite (diffuse map):** determines entity color and shape from a bitmap file. Transparent pixels are supported.  
+![Barril][2]  
 
-![][2] **Sprite (diffuse map):** determines entity color and shape from a bitmap file. Transparent pixels are supported.  
-  
-  
+**Normal map:** used for rich 3D lighting. This bitmap represents what the entity surface looks like. Entities without a normal map will look flat when lit.  
+![Barril NM][3]  
 
+**Gloss map:** used for specular lighting. This bitmap will determine how parts of the sprite should reflect light sources. Brighter pixels increase reflection shininess.  
+![Bariil Gloss][4]   
 
-![][3] **Normal map:** used for rich 3D lighting. This bitmap represents what the entity surface looks like. Entities without a normal map will look flat when lit.  
-  
+**Particle system slot-A/0:** each entity may have up to two particle systems attached to it. Both may be used at the same time for creating effects such as fire (using particle slot A) and smoke (using slot B). If the particle system on slot A is not infinite (has no limited number of repetitions) and its owner entity has a light source, the light source brightness will decrease accordingly to how many particles are still alive.  
+![Particle A][5]  
 
-
-![][4] **Gloss map:** used for specular lighting. This bitmap will determine how parts of the sprite should reflect light sources. Brighter pixels increase reflection shininess.
-
-![][5] **Particle system slot-A/0:** each entity may have up to two particle systems attached to it. Both may be used at the same time for creating effects such as fire (using particle slot A) and smoke (using slot B). If the particle system on slot A is not infinite (has no limited number of repetitions) and its owner entity has a light source, the light source brightness will decrease accordingly to how many particles are still alive.
-
-![][6] **Particle system slot-B/1:** Second particle source.  
-  
-  
-  
-
+**Particle system slot-B/1:** Second particle source.  
+![Particle B][6]  
 
 **Light source:** entities may cast a point light. Lights have individual customization properties such as color and range.
 
@@ -35,9 +30,9 @@ Each entity may consist of:
 
 Combinations of the elements listed above may create various sorts of entities:
 
-![][8] 
+![Fire][8] 
 
-![][9] 
+![Pilar][9] 
 
 Entity content:
 
@@ -69,7 +64,7 @@ Examples of entity usage in script:
     AddEntity("hero.ent", heroPos, @heroHandle);
     heroHandle.AddToPosition(movementVector);
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/entity-editor.png
+ [1]: gfx/entity-editor.png
  [2]: ../../app/webroot/img/barril.png
  [3]: ../../app/webroot/img/barril_nm.png
  [4]: ../../app/webroot/img/barril_gloss.png
