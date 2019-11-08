@@ -4,65 +4,65 @@
     * [File Formats](File-Formats)
       * [The app.enml file](The-app-enml-file)
 
-*   [Entities](/manual/8)
+  * [Entities](Entities)
 
-*   [Entity types](/manual/12)
-*   [Entity states: static and dynamic](/manual/17)
-*   [Entity space and coordinates](/manual/19)
-*   [Temporary entities](/manual/13)
-*   [Lights and entities](/manual/15)
+    * [Entity types](Entity-types)
+    * [Entity states: static and dynamic](Entity-states-static-and-dynamic)
+    * [Entity space and coordinates](Entity-space-and-coordinates)
+    * [Temporary entities](Temporary-entities)
+    * [Lights and entities](Lights-and-entities)
 
-*   [Ethanon Editor](/manual/9)
+    * [Ethanon Editor](Ethanon-Editor)
 
-*   [Entity Editor](/manual/14)
-*   [ParticleFX Editor](/manual/11)
-*   [Scene Editor](/manual/18)
+  * [Entity Editor](Entity-Editor)
+  * [ParticleFX Editor](ParticleFX-Editor)
+  * [Scene Editor](Scene-Editor)
 
-*   [Scripting](/manual/22)
+  * [Scripting](Scripting)
 
-*   [Quick introduction to AngelScript](/manual/23)
-*   [How it works](/manual/24)
+  * [Quick introduction to AngelScript](Quick-introduction-to-AngelScript)
+  * [How it works](How-it-works)
 
-*   [onSceneCreated and onSceneUpdate](/manual/31)
-*   [Entity callbacks](/manual/32)
-*   [Loop diagram](/manual/33)
-*   [Runtime generated scenes](/manual/35)
+  * [onSceneCreated and onSceneUpdate](onSceneCreated-and-onSceneUpdate)
+  * [Entity callbacks](Entity-callbacks)
+  * [Loop diagram](Loop-diagram)
+  * [Runtime generated scenes](Runtime-generated-scenes)
 
-*   [Vector and color types](/manual/70)
-*   [Entity custom data](/manual/36)
+  * [Vector and color types](Vector-and-color-types)
+  * [Entity custom data](Entity-custom-data)
 
-*   [Adding custom variables](/manual/38)
-*   [Retrieving custom variables](/manual/39)
+  * [Adding custom variables](Adding-custom-variables)
+  * [Retrieving custom variables](Retrieving-custom-variables)
 
-*   [Entity Arrays](/manual/40)
+  * [Entity Arrays](Entity-Arrays)
 
-*   [Filling the array](/manual/41)
-*   [Reading the array](/manual/42)
+  * [Filling the array](Filling-the-array)
+  * [Reading the array](Reading-the-array)
 
-*   [Important remarks](/manual/49)
+  * [Important remarks](Important-remarks)
 
-*   [Scene buckets](/manual/44)
+  * [Scene buckets](Scene-buckets)
 
-*   [Getting entities from buckets](/manual/45)
+  * [Getting entities from buckets](Getting-entities-from-buckets)
 
-*   [Optimizing tests by getting only entities nearby](/manual/71)
+  * [Optimizing tests by getting only entities nearby](Optimizing-tests-by-getting-only-entities-nearby)
 
-*   [Changing bucket size](/manual/46)
-*   [Border buckets](/manual/47)
-*   [Remarks on bucket usage](/manual/48)
+  * [Changing bucket size](Changing-bucket-size)
+  * [Border buckets](Border-buckets)
+  * [Remarks on bucket usage](Remarks-on-bucket-usage)
 
-*   [Physics simulation](/manual/72)
+  * [Physics simulation](Physics-simulation)
 
-*   [Manipulating entity-bodies](/manual/74)
-*   [Contact callbacks](/manual/73)
-*   [Joints](/manual/77)
+  * [Manipulating entity-bodies](Manipulating-entity-bodies)
+  * [Contact callbacks](Contact-callbacks)
+  * [Joints](Joints)
 
-*   [Advanced topics](/manual/75)
+  * [Advanced topics](Advanced-topics)
 
-*   [Handling different screen resolutions with global scale](/manual/76)
-*   [Running on Android and iOS](/manual/78)
+  * [Handling different screen resolutions with global scale](Handling-different-screen-resolutions-with-global-scale)
+  * [Running on Android and iOS](Running-on-Android-and-iOS)
 
-*   [Native command listeners](/manual/81)
-*   [Shared data](/manual/82)
+  * [Native command listeners](Native-command-listeners)
+  * [Shared data](Shared-data)
 
-*   [Resource management and loading screens](/manual/79)
+  * [Resource management and loading screens](Resource-management-and-loading-screens)
