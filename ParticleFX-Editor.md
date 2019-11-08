@@ -18,7 +18,7 @@ Particle effect editor generates *.par files that may be loaded by the Entity Ed
 ![][2] 
 
   * **Particles**: maximum number of active particles.
-  * **Repeats**: number&nbsp;of particle life-cycles&nbsp;repetitions before stopping. 0 means it will loop forever.
+  * **Repeats**: number of particle life-cycles repetitions before stopping. 0 means it will loop forever.
   * **Grav X**: gravity vector along the X-axis.
   * **Grav Y**: gravity vector along the Y-axis.
   * **Dir X**: particle direction along the X-axis.

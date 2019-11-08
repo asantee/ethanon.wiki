@@ -2,7 +2,7 @@
 
 Entirely based on classical 2D sprites, Ethanon Engine uses pixel shaders to perform normal map based lighting and supports many sorts of map design (e.g.: isometric, orthogonal, hexagonal) since it relies on arbitrarily positioned entities instead of fixed tiles.
 
-Game flow is controlled by the&nbsp;[AngelScript][3]&nbsp;language, which brings familiar Java/C#/C++ syntax to gameplay scripts.
+Game flow is controlled by the [AngelScript][3] language, which brings familiar Java/C#/C++ syntax to gameplay scripts.
 
 The engine source-code is released under the [MIT open source License][4].
 

@@ -53,7 +53,7 @@ This is called every time another entity-body ceases to overlap the entity to wh
 
 ##### Important remarks
 
-  * Do not delete entities from inside contact callback functions. If you need to remove an entity &nbsp;after a contact event, use [custom data][2] to flag the entity and destroy it from its [regular entity callback][1] function.
+  * Do not delete entities from inside contact callback functions. If you need to remove an entity  after a contact event, use [custom data][2] to flag the entity and destroy it from its [regular entity callback][1] function.
   * Contact callback functions may return up to two intersection points, in world space, and a normalized vector that describes the surface normal for the contact.
   * The entity reference `other` will always point to the other entity object that triggered the contact event.
   * Both `thisEntity` and `other` must have their physics simulation properties enabled in the Entity Editor in order to enable contact callback events. [More about that.][3]

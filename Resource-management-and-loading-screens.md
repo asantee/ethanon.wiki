@@ -29,7 +29,7 @@ prefer naming them as
   
 `entities/boss_entity.png`;  
 `entities/normalmaps/boss_normal.png`;  
-`sprites/boss_avatar_icon.png`&nbsp;instead.
+`sprites/boss_avatar_icon.png` instead.
 
 As in the example above, pre-loading graphic resources inside onSceneCreated function will prevent lag when the level boss appears. Loading every resource used in the level before starting gameplay dynamics is good to minimize lag. But its drawback is that it takes some time to do all that loading, making the player wait.
 
@@ -67,7 +67,7 @@ Loading screens can be achieved by creating a scene whose onSceneUpdate callback
             LoadScene("scenes/my_game_scene.esc");
     }
 
-With this technique we can take any element of the gameplay concept,&nbsp;and create clever custom loading screens, like in Magic Portals (game powered by Ethanon Engine):
+With this technique we can take any element of the gameplay concept, and create clever custom loading screens, like in Magic Portals (game powered by Ethanon Engine):
 
 ![][1] 
 
@@ -116,7 +116,7 @@ This function should be placed on strategic places when a huge amount of new res
 
 On some platforms, like Android, every time the game window is hidden (e.g. the user presses the Home button or receives a call), it won't finish the application. Instead, it will simply pause it, unless the operating system needs to free some memory in order to run another application. Not closing the game application allows the user to resume the game from exactly the same point it had been interrupted.
 
-Some times, when the game is paused by some external force, its window loses its graphic context and, for safety reasons, it releases all graphic and audio resources loaded so far. And&nbsp;when the game is resumed, Ethanon Engine runs a special type of scene callback function called **onResume**, where all resources must be pre-loaded.
+Some times, when the game is paused by some external force, its window loses its graphic context and, for safety reasons, it releases all graphic and audio resources loaded so far. And when the game is resumed, Ethanon Engine runs a special type of scene callback function called **onResume**, where all resources must be pre-loaded.
 
 As well as onSceneCreated and onSceneUpdate callback functions, the onResume function can also be set as a `LoadScene` argument:
 

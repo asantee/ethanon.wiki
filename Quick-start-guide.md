@@ -19,13 +19,13 @@ Here's a step-by-step beginners guide.
 
 Download the [Windows SDK][2] and install it. Make sure you're running as system administrator.
 
-The install wizard copies **Ethanon Editor**, which is used to create and edit game entities, scenes and particle effects. It also comes with&nbsp;**Ethanon Script Editor** (SciTE), the free text editor used to write game scripts.
+The install wizard copies **Ethanon Editor**, which is used to create and edit game entities, scenes and particle effects. It also comes with **Ethanon Script Editor** (SciTE), the free text editor used to write game scripts.
 
 ### Mac OS X
 
 Download the [Mac OS X SDK][2] and copy both _Ethanon Editor.app_ and _machine.app_ to your `/Applications` directory. You will need Sublime Text in order to run your game directly from the script editor (Sublime Text Plugin installation instructions inside the downloadable package).
 
-In order to distribute your game for Mac OS X simply make a copy of _machine.app_ and rename it as you wish, then move all your game content into the `name-of-your-game.app/Contents/Resources/assets` folder. You can also customize your app icon by changing the&nbsp;`name-of-your-game.app/Contents/Resources/icon.icns` file.
+In order to distribute your game for Mac OS X simply make a copy of _machine.app_ and rename it as you wish, then move all your game content into the `name-of-your-game.app/Contents/Resources/assets` folder. You can also customize your app icon by changing the `name-of-your-game.app/Contents/Resources/icon.icns` file.
 
 ### Sublime plug-in alternative (and better) code editor
 

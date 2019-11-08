@@ -2,11 +2,11 @@ Ethanon Engine uses Box2D for physics simulation. Enabling physics simulation on
 
   *  [![][1]][1] 
 
-Ethanon engine will take the&nbsp;Collision box relative Position and Size to scale Box2D's collision body.
+Ethanon engine will take the Collision box relative Position and Size to scale Box2D's collision body.
 
 Enabling a physics-managed body to an entity will transfer control over the entity position and angle to the physics engine. It means that, internally, a Box2D's body (`b2Body`) is created and its simulation begins as soon as the entity is added to scene. Read the "Bodies" section in the [Box2D User Manual][2] to learn more about how bodies work.
 
-Circle body diameter will be computed as&nbsp;`(Box.size.x + Box.size.y) / 2`.
+Circle body diameter will be computed as `(Box.size.x + Box.size.y) / 2`.
 
 Highlighted properties are described below.
 
@@ -14,7 +14,7 @@ Boolean properties:
 
   * Is sensor: highlight this option to flag this entity-body as a sensor. A sensor entity detects collision but does not produce a response (collision).
   * Fixed rotation: toggles the fixed rotation. Entity-bodies such as characters may have this characteristic. Such a body should not rotate, even under load.
-  * Is bullet:&nbsp;fast moving objects in Box2D can be labeled as bullets. Bullets will perform&nbsp;_continuous collision detection_&nbsp;with both static and dynamic bodies. You should decide what bodies should be bullets based on your game design.
+  * Is bullet: fast moving objects in Box2D can be labeled as bullets. Bullets will perform _continuous collision detection_ with both static and dynamic bodies. You should decide what bodies should be bullets based on your game design.
 
 Floating point values:
 
@@ -31,7 +31,7 @@ Physics-simulated Static entities won't be affected by the force or gravity and 
 
 The [Box2D User Manual][2] states that _"A static body does not move under simulation and behaves as if it has infinite mass. Internally, Box2D stores zero for the mass and the inverse mass. Static bodies can be moved manually by the user. A static body has zero velocity. Static bodies do not collide with other static bodies."_
 
-Entitiy-bodies are automatically assigned as dynamic or static according to its&nbsp;[entity state][4].
+Entitiy-bodies are automatically assigned as dynamic or static according to its [entity state][4].
 
  [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/entity-editor-physics.png
  [2]: http://box2d.org/documentation/

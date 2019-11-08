@@ -2,7 +2,7 @@ There are two types of lighting in a scene:
 
 **Entity lights**
 
-  * Lights attached to&nbsp;in-scene&nbsp;entities.
+  * Lights attached to in-scene entities.
   * Useful to represent torches, candles, fire, lamps, etc.
   * May as well belong to invisible entities (entities without sprite)
   * An entity light is always attached to the parent entity, being translated and rotated with it

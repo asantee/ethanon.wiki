@@ -1,4 +1,4 @@
-The&nbsp;`app.enml`&nbsp;defines default application properties for the game. It&nbsp;must be in the project root directory. All properties set in the `default` scope are used on all platforms but these values may be overwritten by platform-specific ones.
+The `app.enml` defines default application properties for the game. It must be in the project root directory. All properties set in the `default` scope are used on all platforms but these values may be overwritten by platform-specific ones.
 
 Example:
 

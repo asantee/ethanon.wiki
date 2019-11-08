@@ -1,4 +1,4 @@
-The Ethanon Engine virtual machine (e.g. machine.exe on Windows) starts by compiling and running&nbsp;main.angelscript placed in the project root directory. Eventually the main script file will `#include` other source files as well.
+The Ethanon Engine virtual machine (e.g. machine.exe on Windows) starts by compiling and running main.angelscript placed in the project root directory. Eventually the main script file will `#include` other source files as well.
 
 Notice that .angelscript files must be encoded as _UTF-8 with BOM_.
 
@@ -26,7 +26,7 @@ Just like many programming languages, a game starts from the main function:
     }
     
 
-Every Ethanon script must have a `void main()` function.&nbsp;This function must be `void` and should not have parameters.
+Every Ethanon script must have a `void main()` function. This function must be `void` and should not have parameters.
 
 `LoadScene` is a global function that loads a scene from an ESC file. The code above loads `my_scene.esc` and runs it in a regular game loop.
 

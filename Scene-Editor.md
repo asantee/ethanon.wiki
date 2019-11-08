@@ -2,13 +2,13 @@ Once the entities (*.ent files) are ready, the Scene Editor is used to compose c
 
 Features:
 
-  * Use the entity selection bar on the bottom of the screen or roll the mouse wheel to browse&nbsp;existing entities
+  * Use the entity selection bar on the bottom of the screen or roll the mouse wheel to browse existing entities
   * Left-click anywhere to place the entity where the cursor is
   * Right-click anywhere to switch to entity selection mode
   * Once in selection mode, left-click any entity in scene to select it
   * Drag and drop any selected entity to move it
   * Press Delete to remove the selected entity from scene
-  * While in the entity placing mode, Hold SHIFT to align&nbsp;it&nbsp;as a tile map
+  * While in the entity placing mode, Hold SHIFT to align it as a tile map
   * Press 'F' to change the starting frame from the selected entity (if it has animation)
   * Hit 'Q' and 'W' keys to rotate entities before placing them.
 
@@ -18,7 +18,7 @@ Features:
 
   * **New**: clear scene and starts a new one.
   * **Open**: open a scene.
-  * **Save**:&nbsp;saves scene.
+  * **Save**: saves scene.
   * **Save as...**: save scene as...
   * **Go to project manager**: sends the user back to the project manager.
 
@@ -60,7 +60,7 @@ While in selection mode, the entity ID will appear at the upper left corner of s
   * **B**: indicates that there's a light here.
   * **C**: indicates that there are particles here.
 
-While browsing entities in the "Place entity" mode, symbols![][5] &nbsp;and![][6] &nbsp;mean that there's either a light source or a particle system attached to the entity.
+While browsing entities in the "Place entity" mode, symbols![][5]  and![][6]  mean that there's either a light source or a particle system attached to the entity.
 
  [1]: ../../app/webroot/img/scene_editor_file_menu.png
  [2]: ../../app/webroot/img/scene_editor_right_panel.png

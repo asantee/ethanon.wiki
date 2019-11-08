@@ -4,7 +4,7 @@ The Editor is divided into three main tools: ParticleFX Editor, Entity Editor an
 
 #### Input fields
 
-Editor tools have numerical input fields that allow using the mouse scroll wheel&nbsp;to gradually increase or decrease their values by scrolling up or down.
+Editor tools have numerical input fields that allow using the mouse scroll wheel to gradually increase or decrease their values by scrolling up or down.
 
 The screenshot below shows three numerical input fields. The one in the middle is selected:
 

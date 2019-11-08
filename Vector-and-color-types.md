@@ -2,7 +2,7 @@ Ethanon has special data types that describe some of the most commonly used elem
 
 #### Vector objects
 
-The `vector2`&nbsp;type can be used to describe a coordinate in a cartesian space, along its&nbsp;`x` and `y` axis. Its structure looks like this:
+The `vector2` type can be used to describe a coordinate in a cartesian space, along its `x` and `y` axis. Its structure looks like this:
 
     class vector2
     {
@@ -40,7 +40,7 @@ There is also another vector object variant named `vector3`, which is equivalent
 
 The `vector3` object can also describe an RGB color value. Where `x`, `y` and `z` are treated as `r`ed, `g`reen and `b`lue color channels respectively.
 
-When used as a color value,&nbsp;`vector3` attributes usually range between `0.0f` and `1.0f`, which is equivalent to a `0-255` range considering one byte per color channel:
+When used as a color value, `vector3` attributes usually range between `0.0f` and `1.0f`, which is equivalent to a `0-255` range considering one byte per color channel:
 
     vector3 red(1,0,0);
     vector3 green(0,1,0);

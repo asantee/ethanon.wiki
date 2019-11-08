@@ -1,10 +1,10 @@
-There are two kinds of callback functions that may be related to a scene:&nbsp;onSceneCreated (also known as pre-loop funcion) and onSceneUpdate (also known as&nbsp;loop function).
+There are two kinds of callback functions that may be related to a scene: onSceneCreated (also known as pre-loop funcion) and onSceneUpdate (also known as loop function).
 
 **onSceneCreated** functions will be executed only once right after the scene is loaded but before it gets rendered for the first time. They are useful for procedures like adding NPC's randomly into the scene before a level starts, or adding custom data to entities.
 
 **onSceneUpdate** functions will be executed at every repetition of the main game loop. This is important to manage menus, control entities or general game events (e.g.: checking if all conditions to finish a level are reached), controlling ambient sound effects or whatever the game needs.
 
-To assign onSceneCreated and&nbsp;onSceneUpdate&nbsp;functions to a scene it is necessary to specify the exact names of the functions when calling the `LoadScene` function, for example:
+To assign onSceneCreated and onSceneUpdate functions to a scene it is necessary to specify the exact names of the functions when calling the `LoadScene` function, for example:
 
     void main()
     {
@@ -23,7 +23,7 @@ To assign onSceneCreated and&nbsp;onSceneUpdate&nbsp;functions to a scene it is 
     }
     
 
-Notice that `LoadScene` has the function names as second and third parameters. `NewGame` is going to be the pre-loop (onSceneCreated) function and `GameLoop` is the loop (onSceneUpdate)&nbsp;function. If any of these parameters aren't empty strings, the core engine will search for functions with exact names. If they cannot be found, the program will exit and output an error message.
+Notice that `LoadScene` has the function names as second and third parameters. `NewGame` is going to be the pre-loop (onSceneCreated) function and `GameLoop` is the loop (onSceneUpdate) function. If any of these parameters aren't empty strings, the core engine will search for functions with exact names. If they cannot be found, the program will exit and output an error message.
 
 If any of these parameters are set as an empty string, the engine will not execute the respective callback function, e.g.:
 

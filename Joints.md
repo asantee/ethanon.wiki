@@ -156,7 +156,7 @@ Notice that joint indexes for multiple joint declarations **must** start from ``
 
 A joint is considered resolved as soon as the engine finds the _other entity_ and creates the `b2Joint` object that will attach them. As soon as a new scene is loaded and before the `onSceneUpdate` function is called, Ethanon Engine scans all entities and resolves all their joints automatically.
 
-If the engine can't find the entity named after&nbsp;`otherEntityName` in its bucket or in any bucket around it, the `b2Joint` object is not created and the joint will be considered unresolved.
+If the engine can't find the entity named after `otherEntityName` in its bucket or in any bucket around it, the `b2Joint` object is not created and the joint will be considered unresolved.
 
 When adding entities with joints dynamically, make sure you insert entity `B` into scene as well (the _other entity_, preferably near entity `A`), and then call the `ETHEntity::ResolveJoints` method:
 

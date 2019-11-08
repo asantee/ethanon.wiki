@@ -1,6 +1,6 @@
 Ethanon Engine games aim multiple platforms, from smartphones and tablets to desktop. For that reason, games should be able to run on an infinity of screen resolutions and aspects.
 
-By default, Ethanon uses one-by-one pixel scale over scene sizes. For example, if we're running our game on&nbsp;`1280 x 720` pixels resolution window, an entity which is `360` pixels tall will fill half of screen height by default.
+By default, Ethanon uses one-by-one pixel scale over scene sizes. For example, if we're running our game on `1280 x 720` pixels resolution window, an entity which is `360` pixels tall will fill half of screen height by default.
 
 If the entity mentioned above is really supposed to have half the size of the screen height, and were only running the game on that `1280 x 720` pixels window, we're fine. But what if we want that `360` pixels tall entity to always fill half of any screen, no matter what that resolution it is?
 
@@ -25,7 +25,7 @@ All we need to do is choose a _best_ screen height and the engine will automatic
     }
     
 
-The sample above sets the global scale factor to `screenHeight / 720`. By doing that, the engine will automatically scale every entity added after the call using that scale factor. For example, if our `360` pixels tall entity is in a screen size which is `480` pixels tall, its in-scene height will now be `240`&nbsp;(half of&nbsp;480).
+The sample above sets the global scale factor to `screenHeight / 720`. By doing that, the engine will automatically scale every entity added after the call using that scale factor. For example, if our `360` pixels tall entity is in a screen size which is `480` pixels tall, its in-scene height will now be `240` (half of 480).
 
 It is recommended to set global scaling factor inside the `main` function and before loading the first scene. Once the fixed global scale factor is set, it doesn't need to be set again, it persists as long as the application is running and will be applied to every scene and every entity.
 
@@ -45,7 +45,7 @@ Operations such as `AddToCameraPos`, `ETHEntity::AddToPosition`, `SetGravity`, `
 
 With the global scaling system, developers may choose a best screen resolution and compose scenes as if the game would always run on that specific screen, and the global scaling system will help making sure the game will run seamlessly on different screen sizes and aspects.
 
-Optionally, we may use screen width to compute global scale factor with&nbsp;`SetFixedWidth` function instead, which may work better on games that run on portrait mode. Check the API Reference pages for more [Global scaling][1] utility functions.
+Optionally, we may use screen width to compute global scale factor with `SetFixedWidth` function instead, which may work better on games that run on portrait mode. Check the API Reference pages for more [Global scaling][1] utility functions.
 
 ### Scaling sprites and texts
 

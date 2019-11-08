@@ -8,28 +8,28 @@ Entities may be dynamically added to scene during gameplay through scripting (`A
 
 Each entity may consist of:
 
-![][2] **Sprite (diffuse map):**&nbsp;determines entity color and shape from a bitmap file. Transparent pixels are supported.  
+![][2] **Sprite (diffuse map):** determines entity color and shape from a bitmap file. Transparent pixels are supported.  
   
   
 
 
-![][3] **Normal map:**&nbsp;used for rich 3D lighting.&nbsp;This bitmap represents what the entity surface looks like. Entities without a normal map will look flat when lit.  
+![][3] **Normal map:** used for rich 3D lighting. This bitmap represents what the entity surface looks like. Entities without a normal map will look flat when lit.  
   
 
 
-![][4] **Gloss map:**&nbsp;used for specular lighting.&nbsp;This bitmap will determine how parts of the sprite should reflect light sources. Brighter pixels increase reflection shininess.
+![][4] **Gloss map:** used for specular lighting. This bitmap will determine how parts of the sprite should reflect light sources. Brighter pixels increase reflection shininess.
 
-![][5] **Particle system slot-A/0:**&nbsp;each entity may have up to two particle systems attached to it. Both may be used at the same time for creating effects such as fire (using particle slot A) and smoke (using slot B). If the particle system on slot A is not infinite (has no limited number of repetitions) and its owner entity has a light source, the light source brightness will decrease accordingly to how many particles are still alive.
+![][5] **Particle system slot-A/0:** each entity may have up to two particle systems attached to it. Both may be used at the same time for creating effects such as fire (using particle slot A) and smoke (using slot B). If the particle system on slot A is not infinite (has no limited number of repetitions) and its owner entity has a light source, the light source brightness will decrease accordingly to how many particles are still alive.
 
-![][6] **Particle system slot-B/1:**&nbsp;Second particle source.  
+![][6] **Particle system slot-B/1:** Second particle source.  
   
   
   
 
 
-**Light source:**&nbsp;entities may cast a point light. Lights have individual customization properties such as color and range.
+**Light source:** entities may cast a point light. Lights have individual customization properties such as color and range.
 
-**Light halo bitmap:**&nbsp;if the entity has its own light source, it may have a bitmap to be rendered as a light halo (optional).
+**Light halo bitmap:** if the entity has its own light source, it may have a bitmap to be rendered as a light halo (optional).
 
 **Physics-simulated body:** a Box2D body can be assigned to entity in order to enable simulation. The collision shape may be a _box_, _circle_, a _polygon_ or a _compound shape_. [More about physics on Ethanon Engine][7].
 

@@ -15,11 +15,11 @@ This is where all entity components are set up. Including sprite bitmap assignme
 ![][2] 
 
   * **Add entity bitmap**: assigns a sprite to the entity.
-  * **Add normal map**:&nbsp;assigns&nbsp;a normal map to the entity.
-  * **Add halo bitmap**:&nbsp;assigns&nbsp;a halo bitmap. It will be visible only if the entity has a light source.
-  * **Add gloss bitmap**:&nbsp;assigns&nbsp;a gloss bitmap to the entity. It will enable specular reflections on the entity surface.
-  * **Add particle slot A**:&nbsp;assigns&nbsp;a particle system to the first particle slot.
-  * **Add particle slot B**:&nbsp;assigns&nbsp;a particle system to the second particle slot.
+  * **Add normal map**: assigns a normal map to the entity.
+  * **Add halo bitmap**: assigns a halo bitmap. It will be visible only if the entity has a light source.
+  * **Add gloss bitmap**: assigns a gloss bitmap to the entity. It will enable specular reflections on the entity surface.
+  * **Add particle slot A**: assigns a particle system to the first particle slot.
+  * **Add particle slot B**: assigns a particle system to the second particle slot.
 
 **Remove... menu**:
 
@@ -101,7 +101,7 @@ The fields below will show up if the entity has active particle systems:
 **Blend mode**:
 
   * **Default**: sprite bitmap alpha channel controls transparency levels.
-  * **Additive**: sprite color will be added to the background color (make colors&nbsp;brighter).
+  * **Additive**: sprite color will be added to the background color (make colors brighter).
   * **Modulate**: sprite color will be multiplied by the background color (make colors darker).
 
 **Particle start position**:
