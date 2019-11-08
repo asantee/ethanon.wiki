@@ -37,47 +37,47 @@ After the plug-in is installed, in order to enable it for Building and Running E
 
 ## The basics project and scene setup
 
-*  [![][5]][5] 
+[![][5]][5] 
  
 Open the **Ethanon Editor**, click `File` and `New project...`
 
-*  [![][6]][6] 
+[![][6]][6] 
  
 Create a new folder for our new project, give it a name and save the `.ethproj` file
 
-*  [![][7]][7] 
+[![][7]][7] 
  
 Enter the `Entity editor` tab
 
-*  [![][8]][8] 
+[![][8]][8] 
  
 Copy the [spaceship.png][9] file into the `/ee-hello-world/entities/` directory.
  
 Click `Add resources` and select `Add entity bitmap`
 
-*  [![][10]][10] 
+[![][10]][10] 
  
 Choose your `spaceship.png` file
 
-*  [![][11]][11] 
+[![][11]][11] 
  
 If everything went right, you will see the space ship sprite in the origin
 
-*  [![][12]][12] 
+[![][12]][12] 
  
 Save the entity as `spaceship.ent`. Make sure you save it in the folder `/ee-hello-world/entities/`
 
-*  [![][13]][13] 
+[![][13]][13] 
  
 1. Now let's open the `Scene editor` tab
 
 2. Move the cursor to the bottom of the window and click the `spaceship.ent` thumbnail to select it
 
-*  [![][14]][14] 
+[![][14]][14] 
  
 Add one spaceship to scene by clicking where you want to put it
 
-*  [![][15]][15] 
+[![][15]][15] 
  
 Click `File`, choose `Save` and save our scene as `scenes/first_scene.esc`
 
