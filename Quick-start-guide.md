@@ -143,7 +143,7 @@ More examples in the [ethanon-samples repository at GitHub][19]:
  [13]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/08.0.png
  [14]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/09.0.png
  [15]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/10.0.png
- [16]: ../../manual/32
+ [16]: Entity-callbacks
  [17]: ../../api/class/9
  [18]: ../../api/class/10
  [19]: https://github.com/asantee/ethanon-samples
