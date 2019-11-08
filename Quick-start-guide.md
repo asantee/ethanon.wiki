@@ -138,22 +138,22 @@ More examples in the [ethanon-samples repository at GitHub][19]:
  [8]: gfx/quick-start-guide/04.0.png
  [9]: gfx/quick-start-guide/spaceship.png
  [10]: quick-start-guide/05.0.png
- [11]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/06.0.png
- [12]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/07.0.png
- [13]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/08.0.png
- [14]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/09.0.png
- [15]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/10.0.png
+ [11]: gfx/quick-start-guide/06.0.png
+ [12]: gfx/quick-start-guide/07.0.png
+ [13]: gfx/quick-start-guide/08.0.png
+ [14]: gfx/quick-start-guide/09.0.png
+ [15]: gfx/quick-start-guide/10.0.png
  [16]: Entity-callbacks
  [17]: ../../api/class/9
  [18]: ../../api/class/10
  [19]: https://github.com/asantee/ethanon-samples
- [20]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/samples/01-moving-spaceship.png
+ [20]: gfx/samples/01-moving-spaceship.png
  [21]: https://github.com/asantee/ethanon-samples/tree/master/quick-start/01-moving-spaceship
- [22]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/samples/02-shooting-spaceship.png
+ [22]: gfx/samples/02-shooting-spaceship.png
  [23]: https://github.com/asantee/ethanon-samples/tree/master/quick-start/02-shooting-spaceship
- [24]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/samples/03-fps-independent-movement.png
+ [24]: gfx/samples/03-fps-independent-movement.png
  [25]: https://github.com/asantee/ethanon-samples/tree/master/quick-start/03-fps-independent-movement
- [26]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/samples/04-audio-samples.png
+ [26]: gfx/samples/04-audio-samples.png
  [27]: https://github.com/asantee/ethanon-samples/tree/master/quick-start/04-audio-samples
- [28]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/samples/05-buttons-and-scene-change.png
+ [28]: gfx/samples/05-buttons-and-scene-change.png
  [29]: https://github.com/asantee/ethanon-samples/tree/master/quick-start/05-buttons-and-scene-change
