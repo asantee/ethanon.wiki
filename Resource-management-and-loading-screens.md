@@ -135,4 +135,4 @@ As well as onSceneCreated and onSceneUpdate callback functions, the onResume fun
 
 When graphic resources aren't pre-loaded inside the onResume function, Ethanon will load them on-demand, however, since audio resources aren't loaded on-demand, they must be loaded again.
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/loading-screen.png
+ [1]: gfx/loading-screen.png

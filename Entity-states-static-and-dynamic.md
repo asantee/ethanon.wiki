@@ -18,4 +18,4 @@ Entity state may be enabled in the Entity Editor.
     
     Highlight the Static entity toggle button in order to make it static. Disabling it will turn the entity dynamic.
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/static-entity-toggle.png
+ [1]: gfx/static-entity-toggle.png

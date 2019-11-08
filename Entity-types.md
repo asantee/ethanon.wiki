@@ -27,6 +27,6 @@ Entities are rendered from back to front. They are ascendantely sorted by z-posi
     
     Side scrolling games can use only horizontal entities and a z-axis direction of `(0,0)` is recommended. Z position may then be used to sort entity layers.
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/entity-types.png
- [2]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/chrono_trigger.png
- [3]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/super_mario_world.png
+ [1]: gfx/entity-types.png
+ [2]: gfx/chrono_trigger.png
+ [3]: gfx/super_mario_world.png

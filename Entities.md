@@ -70,6 +70,6 @@ Examples of entity usage in script:
  [4]: ../../app/webroot/img/barril_gloss.png
  [5]: ../../app/webroot/img/particle_a.png
  [6]: ../../app/webroot/img/particle_b.png
- [7]: ../../manual/72
+ [7]: Physics-simulation
  [8]: ../../app/webroot/img/fire.png
  [9]: ../../app/webroot/img/pilar.png

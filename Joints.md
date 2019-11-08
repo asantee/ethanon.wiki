@@ -227,8 +227,8 @@ Check the [ETHRevoluteJoint][4] page in the API reference for the full list of m
 
 Parts of this section were adapted from the [Box2D User Manual][5].
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/editing-ent-file.png
- [2]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/revolute-joint.png
+ [1]: gfx/editing-ent-file.png
+ [2]: gfx/revolute-joint.png
  [3]: https://github.com/asantee/ethanon-samples/tree/master/intermediate/physics-joints
  [4]: ../../api/class/15
  [5]: http://box2d.org/manual.pdf

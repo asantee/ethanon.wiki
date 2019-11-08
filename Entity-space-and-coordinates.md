@@ -26,9 +26,9 @@ Z-axis direction is set to `vector2(0,-1)` by default, which means that entities
 
 Side-scrollers like Super Mario or most space shooters would rather have `vector2(0,0)` as z-direction.
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/ethanon-canvas.png
+ [1]: gfx/ethanon-canvas.png
  [2]: ../../app/webroot/img/origin.png
- [3]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/pivot-adjust.png
+ [3]: gfx/pivot-adjust.png
  [4]: ../../app/webroot/img/ztest0.png
  [5]: ../../app/webroot/img/ztest1.png
- [6]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/adv-props-zaxis-dir.png
+ [6]: gfx/adv-props-zaxis-dir.png

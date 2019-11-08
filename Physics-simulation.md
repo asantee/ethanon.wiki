@@ -33,7 +33,7 @@ The [Box2D User Manual][2] states that _"A static body does not move under simul
 
 Entitiy-bodies are automatically assigned as dynamic or static according to its [entity state][4].
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/entity-editor-physics.png
+ [1]: gfx/entity-editor-physics.png
  [2]: http://box2d.org/documentation/
  [3]: ../../api/functions/11
  [4]: ../../manual/17

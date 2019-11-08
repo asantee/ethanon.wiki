@@ -34,7 +34,7 @@ The engine source-code is released under the [MIT open source License][4].
 
 The current standard script editor is SciTE. Sublime plug-in is available [here][5]!
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/ethanon-warlock.png
+ [1]: gfx/ethanon-warlock.png
  [2]: http://ethanonengine.com
  [3]: http://www.angelcode.com/angelscript/
  [4]: http://opensource.org/licenses/mit-license.php
