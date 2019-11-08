@@ -112,9 +112,9 @@ The lines of code below will use [entity callbacks][16] to move our spaceship en
 
 Learn more:
 
-   * [Entity callbacks][16]
-   * [ETHEntity object][17]
-   * [ETHInput object][18]
+* [Entity callbacks][16]
+* [ETHEntity object][17]
+* [ETHInput object][18]
 
 Try adding more entities, changing movement speed or anything your imagination comes up with!
 
@@ -122,11 +122,16 @@ Try adding more entities, changing movement speed or anything your imagination c
 
 More examples in the [ethanon-samples repository at GitHub][19]:
 
-    * [![][20]][21] 
-    * [![][22]][23] 
-    * [![][24]][25] 
-    * [![][26]][27] 
-    * [![][28]][29]
+  ## Moving Spaceship:
+  [![Moving Spaceship][20]][21] 
+  ## Shooting Spaceship:
+  [![Shooting Spaceship][22]][23] 
+  ## FPS independent movement:
+  [![FPS independent movement][24]][25] 
+  ## Audio Samples:
+  [![Audio Samples][26]][27] 
+  ## Buttons ans scene change:
+  [![Buttons ans scene change][28]][29] 
 
  [1]: gfx/quick-start-guide/00.x.png
  [2]: http://ethanonengine.com/downloads/
