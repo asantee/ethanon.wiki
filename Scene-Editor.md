@@ -12,7 +12,7 @@ Features:
   * Press 'F' to change the starting frame from the selected entity (if it has animation)
   * Hit 'Q' and 'W' keys to rotate entities before placing them.
 
-**File Menu**:
+### **File Menu**:
 
 ![][1] 
 
@@ -22,16 +22,16 @@ Features:
   * **Save as...**: save scene as...
   * **Go to project manager**: sends the user back to the project manager.
 
-**Right panel**:
+### **Right panel**:
 
 ![][2] 
 
-**Lighting mode**:
+### **Lighting mode**:
 
   * **Pixel shaded**: enables per-pixel lighting (if supported).
   * **Vertex shaded**: enables per-vertex lighting.
 
-**Tools**
+### **Tools**
 
   * **Place entity**: activates the entity browsing and placing mode.
   * **Select entity**: activates the entity selection mode.
@@ -46,13 +46,13 @@ Features:
   * **Use static lightmaps**: enables or disables pre-rendered static lightmaps.
   * **Show custom data**: when active, shows all custom data stored in the entities.
 
-**"Select entity" mode**:
+### **"Select entity" mode**:
 
 ![][3] 
 
 While in selection mode, the entity ID will appear at the upper left corner of selected and highlighted entities.
 
-**"Place entity" mode**:
+### **"Place entity" mode**:
 
 ![][4] 
 
@@ -62,9 +62,9 @@ While in selection mode, the entity ID will appear at the upper left corner of s
 
 While browsing entities in the "Place entity" mode, symbols![][5]  and![][6]  mean that there's either a light source or a particle system attached to the entity.
 
- [1]: ../../app/webroot/img/scene_editor_file_menu.png
- [2]: ../../app/webroot/img/scene_editor_right_panel.png
- [3]: ../../app/webroot/img/scene_editor_selection_mode.png
- [4]: ../../app/webroot/img/scene_editor_placing_mode.png
- [5]: ../../app/webroot/img/l.png
- [6]: ../../app/webroot/img/p.png
+[1]: ../../app/webroot/img/scene_editor_file_menu.png
+[2]: ../../app/webroot/img/scene_editor_right_panel.png
+[3]: ../../app/webroot/img/scene_editor_selection_mode.png
+[4]: ../../app/webroot/img/scene_editor_placing_mode.png
+[5]: ../../app/webroot/img/l.png
+[6]: ../../app/webroot/img/p.png

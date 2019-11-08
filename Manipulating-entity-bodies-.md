@@ -21,4 +21,4 @@ Retrieving the physics controller of an entity is very simple, all we need to do
 
 Browse all `ETHPhysicsController` methods in the [API reference pages][1].
 
- [1]: ../api/class/14
+[1]: ../api/class/14

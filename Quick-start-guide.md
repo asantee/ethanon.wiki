@@ -122,16 +122,16 @@ Try adding more entities, changing movement speed or anything your imagination c
 
 More examples in the [ethanon-samples repository at GitHub][19]:
 
-  ## Moving Spaceship:
-  [![Moving Spaceship][20]][21] 
-  ## Shooting Spaceship:
-  [![Shooting Spaceship][22]][23] 
-  ## FPS independent movement:
-  [![FPS independent movement][24]][25] 
-  ## Audio Samples:
-  [![Audio Samples][26]][27] 
-  ## Buttons ans scene change:
-  [![Buttons ans scene change][28]][29] 
+### Moving Spaceship:
+[![Moving Spaceship][20]][21] 
+### Shooting Spaceship:
+[![Shooting Spaceship][22]][23] 
+### FPS independent movement:
+[![FPS independent movement][24]][25] 
+### Audio Samples:
+[![Audio Samples][26]][27] 
+### Buttons ans scene change:
+[![Buttons ans scene change][28]][29] 
 
  [1]: gfx/quick-start-guide/00.x.png
  [2]: http://ethanonengine.com/downloads/
