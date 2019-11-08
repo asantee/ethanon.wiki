@@ -8,8 +8,8 @@ The engine source-code is released under the [MIT open source License][4].
 
 ### Engine goals
 
-  * **Highly scriptable  
-** Letting the developer code his way through game mechanics in an imperative way encourages the creation of innovative elements. The way the scripting language is bound to the core engine allows highly customizable events that couldn't be so easily achieved in a more declarative environment.  
+  * **Highly scriptable**  
+    Letting the developer code his way through game mechanics in an imperative way encourages the creation of innovative elements. The way the scripting language is bound to the core engine allows highly customizable events that couldn't be so easily achieved in a more declarative environment.  
   
     
   * **Familiar language**  
@@ -28,9 +28,9 @@ The engine source-code is released under the [MIT open source License][4].
 
 **Ethanon tools currently run on:** 
 
-  * Windows (XP+)
-  * Mac OS X (10.6+)_  
-_  Ports for Linux are coming in a near future.
+  * Windows (XP+)  
+  * Mac OS X (10.6+)  
+  _Ports for Linux are coming in a near future._
 
 The current standard script editor is SciTE. Sublime plug-in is available [here][5]!
 
