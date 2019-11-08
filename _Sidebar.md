@@ -1,4 +1,5 @@
 * [About Ethanon Engine](Home)
+  * [Frequently Asked Questions](FAQ)
   * [Quick start guide](Quick-start-guide)
     * [Project directories and hierarchy](Project-directories-and-hierarchy)
     * [File Formats](File-Formats)

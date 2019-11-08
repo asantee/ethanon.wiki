@@ -1,1 +1,0 @@
-It probably is. Although its power hasn't been extensively explored yet, the scripting system probably offers all necessary features. Also, the spatial hashing culling system should support very large scenes without problems.

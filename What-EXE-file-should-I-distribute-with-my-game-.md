@@ -1,1 +1,0 @@
-You should distribute your game with the machine.exe file and your main.as (source-code) or the game.bin file (byte code file, in case you don't want to share your source-code). When your game is finished, you can rename the machine.exe to whatever\_the\_name\_of\_your\_game\_is.exe.

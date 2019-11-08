@@ -1,1 +1,0 @@
-&nbsp;It uses AngelScript, which is quite similar to C++, C# or Java.

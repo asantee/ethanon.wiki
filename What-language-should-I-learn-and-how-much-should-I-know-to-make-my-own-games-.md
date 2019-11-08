@@ -1,1 +1,0 @@
-C/C++ programming skills are pretty much recommended. How much you should know depends on how complex you want your game to be. Game logic understanding is essential. If you have no idea what a game loop is, or how animation and vector math works, you should google it and understand it before using Ethanon Engine.

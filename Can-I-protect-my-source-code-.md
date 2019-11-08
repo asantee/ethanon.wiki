@@ -1,1 +1,0 @@
-Yes. Just distribute your game with the game.bin instead of the main.as file. The game.bin file will be automatically generated every time you run the machine.exe and it finds the main.as source-code.
