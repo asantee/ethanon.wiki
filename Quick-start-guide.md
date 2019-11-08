@@ -128,7 +128,7 @@ More examples in the [ethanon-samples repository at GitHub][19]:
     * [![][26]][27] 
     * [![][28]][29]
 
- [1]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/00.x.png
+ [1]: doc-gfx/gfx/quick-start-guide/00.x.png
  [2]: http://ethanonengine.com/downloads/
  [3]: http://www.sublimetext.com/
  [4]: https://dl.dropboxusercontent.com/u/42072982/ethanon_share/gfx/sublime-plugin-enable.png
