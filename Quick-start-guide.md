@@ -128,16 +128,16 @@ More examples in the [ethanon-samples repository at GitHub][19]:
     * [![][26]][27] 
     * [![][28]][29]
 
- [1]: doc-gfx/gfx/quick-start-guide/00.x.png
+ [1]: gfx/quick-start-guide/00.x.png
  [2]: http://ethanonengine.com/downloads/
  [3]: http://www.sublimetext.com/
- [4]: https://dl.dropboxusercontent.com/u/42072982/ethanon_share/gfx/sublime-plugin-enable.png
- [5]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/01.0.png
- [6]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/02.0.png
- [7]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/03.0.png
- [8]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/04.0.png
- [9]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/spaceship.png
- [10]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/05.0.png
+ [4]: gfx/sublime-plugin-enable.png
+ [5]: gfx/quick-start-guide/01.0.png
+ [6]: gfx/quick-start-guide/02.0.png
+ [7]: gfx/quick-start-guide/03.0.png
+ [8]: gfx/quick-start-guide/04.0.png
+ [9]: gfx/quick-start-guide/spaceship.png
+ [10]: quick-start-guide/05.0.png
  [11]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/06.0.png
  [12]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/07.0.png
  [13]: https://dl.dropbox.com/u/42072982/ethanon_share/gfx/quick-start-guide/08.0.png
